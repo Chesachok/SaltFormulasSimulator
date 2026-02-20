@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>SaltFormulas</title>
+</head>
+
+<body>
+    <div class="contenier">
+        <div class="left-block">
+
+            <img id="M" class="img-M" src="img/M.png" alt="Упс...." style="width: 45vw; height: 45vw;">
+        </div>
+        <div class="center-block">
+            <button onclick="Tutorial()" class="btn_tutorial">?</button>
+            <button onclick="Start()">Вращать</button>
+
+            <div class="answer" id="answer">
+                <h1>></h1>
+                <p id="answer_block" style="text-align: center;">Нажмите на "Вращать" для начала</p>
+                <h1><</h1>
+            </div>
+
+            <button id="check" onclick="Checking(OnumM,OnumKO)">Проверить</button>
+        </div>
+        <div class="right-block">
+            <img id="KO" class="img-KO" src="img/KO.png" alt="Упс...." style="width: 45vw; height: 45vw;">
+        </div>
+        <div id="tutorial_block">
+            <p> <b>1. Определи валентность: </b> <br>
+                    -Металла (по таблице Менделеева).<br>
+                    -Аниона (по таблице Кислотный остатков).<br>
+                    <b>2. Найди Наименьшее общее кратное валентностей (НОД):</b><br>
+                    1. Разложи: На простые множители оба числа.<br>
+                    2. Выбери: Общие множители.<br>
+                    3. Перемножь: Общие множители в наименьшей степени.<br>
+
+                    <i>Пример: НОД(12, 18)<br>
+                    12 = 2² * 3<br>
+                    18 = 2 * 3²<br>
+                    НОД = 2 * 3 = 6.<br></i>
+                    <b>3. Раздели: Раздели НОД на валентность каждого иона.</b><br>
+                    <b>Запиши: Полученные числа - индексы.</b> 
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
